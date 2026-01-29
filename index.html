@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Cavio - Premium café experience with artisan coffee, fresh pastries, and a warm atmosphere. Visit us today.">
+    <title>Cavio | Premium Café Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="loaded" style="overflow: hidden;">
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Cavio</a>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu" class="active">Menu</a></li>
+                <li><a href="#orderTracking" class="">Track Order</a></li>
+                <li><a href="#about" class="">About</a></li>
+                <li><a href="#contact" class="">Contact</a></li>
+            </ul>
+            <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+                <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                <span class="cart-count" id="cartCount" style="display: none;">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-tagline">Est. 2024</span>
+            <h1 class="hero-title">Experience the Art<br>of Fine Coffee</h1>
+            <p class="hero-description">Where every cup tells a story. Discover our handcrafted brews, artisan pastries,
+                and the warmth of a true café experience.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#contact" class="btn btn-secondary">Visit Us</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">☕</div>
+                    <h3>Artisan Coffee</h3>
+                    <p>Single-origin beans roasted to perfection</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">🥐</div>
+                    <h3>Fresh Pastries</h3>
+                    <p>Baked daily with premium ingredients</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="feature-icon">✨</div>
+                    <h3>Cozy Ambiance</h3>
+                    <p>A warm space to relax and connect</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Selection</span>
+                <h2 class="section-title">Crafted with Passion</h2>
+                <p class="section-subtitle">Each item on our menu is carefully selected and prepared to deliver an
+                    exceptional experience.</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-card fade-in" data-id="1" data-name="Signature Espresso" data-price="4.50">
+                    <div class="menu-image"
+                        style="background-image: url(./image/Newfolder/Dessert/CheesecakeStrawberry.jpg);">
+                        <span class="menu-badge">Popular</span>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3>Cheese cake Strawberry</h3>
+                            <span class="menu-price">$4.50</span>
+                        </div>
+                        <p>Rich, bold, and perfectly balanced with notes of dark chocolate and caramel.</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card fade-in" data-id="2" data-name="Vanilla Latte" data-price="5.50">
+                    <div class="menu-image" style="background-image: url(./image/Newfolder/Freshjuice/Guava.jpg);">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3>Guava</h3>
+                            <span class="menu-price">$5.50</span>
+                        </div>
+                        <p>Silky steamed milk with espresso and a touch of Madagascar vanilla.</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card fade-in" data-id="3" data-name="Caramel Macchiato" data-price="5.75">
+                    <div class="menu-image"
+                        style="background-image: url(./image/Newfolder/Smoothiesoda/Blueberry.jpg);">
+                        <span class="menu-badge">New</span>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3>Blueberry</h3>
+                            <span class="menu-price">$5.75</span>
+                        </div>
+                        <p>Espresso layered with vanilla, milk foam, and house-made caramel drizzle.</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card fade-in" data-id="4" data-name="Butter Croissant" data-price="3.50">
+                    <div class="menu-image" style="background-image: url(./image/Newfolder/Waffel/1.jpg);">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3>Miniwaffle</h3>
+                            <span class="menu-price">$3.50</span>
+                        </div>
+                        <p>Flaky, golden layers of French butter pastry, baked fresh every morning.</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card fade-in visible" data-id="5" data-name="Matcha Latte" data-price="5.25">
+                    <div class="menu-image"
+                        style="background-image: url(./image/Newfolder/Icecoffee/Icedcaramelmacchiato.jpg);">
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3>Iced Caramel Macchiato</h3>
+                            <span class="menu-price">$5.25</span>
+                        </div>
+                        <p>Ceremonial grade Japanese matcha whisked with creamy oat milk.</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="menu-card fade-in visible" data-id="6" data-name="Chocolate Fondant" data-price="6.00">
+                    <div class="menu-image"
+                        style="background-image: url(./image/Newfolder/Smoothiesoda/Raspberry.jpg);">
+                        <span class="menu-badge">Chef's Pick</span>
+                    </div>
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3>Raspberry</h3>
+                            <span class="menu-price">$6.00</span>
+                        </div>
+                        <p>Warm Belgian chocolate cake with a molten center, served with cream.</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="see-more-container">
+                <button class="see-more-btn" id="seeMoreBtn">
+                    <span>See Full Menu</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Menu Modal -->
+    <div class="full-menu-modal" id="fullMenuModal">
+        <div class="full-menu-content">
+            <div class="full-menu-header">
+                <h2>🍽️ Full Menu</h2>
+                <button class="close-modal-btn" id="closeMenuModal">×</button>
+            </div>
+            <div class="full-menu-categories">
+                <button class="category-btn active" data-category="coffee">☕ Coffee</button>
+                <button class="category-btn" data-category="drinks">🥤 Drinks</button>
+                <button class="category-btn" data-category="food">🍽️ Food</button>
+                <button class="category-btn" data-category="desserts">🍰 Desserts</button>
+            </div>
+            <div class="full-menu-grid" id="fullMenuGrid">
+                <div class="full-menu-card" data-id="101" data-name="Turkish Coffee" data-price="45">
+                    <div class="full-menu-image" style="background-image: url('./image/Hotcoffee/turkish.jpg');">
+                        <span class="product-badge">Popular</span>
+                        <span class="product-price-badge">45.00 EGP</span>
+                        <button class="add-cart-btn" onclick="addProductToCart(101, 'Turkish Coffee', 45)">
+                            <span>🛒</span> Add
+                        </button>
+                        <!-- <div class="product-icon">☕</div> -->
+                    </div>
+                    <div class="full-menu-card-content">
+                        <h3 class="product-name">Turkish Coffee</h3>
+                        <p class="product-desc">Rich, bold, and perfectly balanced with notes of dark chocolate and
+                            caramel.</p>
+                    </div>
+                </div>
+
+                <div class="full-menu-card" data-id="102" data-name="Macchiato" data-price="55">
+                    <div class="full-menu-image" style="background-image: url('./image/Hotcoffee/macchiato.jpg');">
+                        <span class="product-price-badge">55.00 EGP</span>
+                        <button class="add-cart-btn" onclick="addProductToCart(102, 'Macchiato', 55)">
+                            <span>🛒</span> Add
+                        </button>
+                        <!-- <div class="product-icon">☕</div> -->
+                    </div>
+                    <div class="full-menu-card-content">
+                        <h3 class="product-name">Macchiato</h3>
+                        <p class="product-desc">Silky steamed milk with espresso and a touch of Madagascar vanilla.</p>
+                    </div>
+                </div>
+
+                <div class="full-menu-card" data-id="103" data-name="Cortado" data-price="57.5">
+                    <div class="full-menu-image" style="background-image: url('./image/Hotcoffee/cortado.jpg');">
+                        <span class="product-badge">New</span>
+                        <span class="product-price-badge">57.50 EGP</span>
+                        <button class="add-cart-btn" onclick="addProductToCart(103, 'Cortado', 57.5)">
+                            <span>🛒</span> Add
+                        </button>
+                        <!-- <div class="product-icon">☕</div> -->
+                    </div>
+                    <div class="full-menu-card-content">
+                        <h3 class="product-name">Cortado</h3>
+                        <p class="product-desc">Espresso layered with vanilla, milk foam, and house-made caramel
+                            drizzle.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image fade-in visible">
+                    <div class="about-image-inner"></div>
+                    <div class="about-image-accent"></div>
+                </div>
+                <div class="about-content fade-in visible">
+                    <span class="section-tag">Our Story</span>
+                    <h2 class="section-title">More Than Just Coffee</h2>
+                    <p class="about-text">At Cavio, we believe that great coffee is an art form. Founded in 2024, our
+                        journey began with a simple mission: to create a space where quality meets comfort, and every
+                        cup is crafted with intention.</p>
+                    <p class="about-text">We source our beans from sustainable farms across the globe, roast them in
+                        small batches, and prepare each drink with meticulous care. But beyond the coffee, Cavio is
+                        about community—a place where ideas flow, connections form, and moments become memories.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Coffee Origins</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Sustainable</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What People Say</span>
+                <h2 class="section-title">Loved by Coffee Enthusiasts</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in visible">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The best coffee I've ever had. The atmosphere is so inviting, and the
+                        staff truly care about their craft."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div class="author-info">
+                            <span class="author-name">Sarah M.</span>
+                            <span class="author-title">Regular Customer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in visible">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Cavio has become my second home. Perfect for remote work, and their
+                        pastries are absolutely divine."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">J</div>
+                        <div class="author-info">
+                            <span class="author-name">James L.</span>
+                            <span class="author-title">Freelancer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-in visible">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Every detail is thoughtful—from the music to the cup design. A true
+                        premium café experience."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">E</div>
+                        <div class="author-info">
+                            <span class="author-name">Emma K.</span>
+                            <span class="author-title">Food Blogger</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Tracking Section -->
+    <section class="order-tracking" id="orderTracking">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Track Your Order</span>
+                <h2 class="section-title">Order Status</h2>
+                <p class="section-subtitle">Enter your order ID to track your delivery status in real-time.</p>
+            </div>
+            <div class="tracking-container">
+                <form id="trackingForm" class="tracking-form">
+                    <div class="tracking-input-group">
+                        <input type="text" id="trackOrderId" placeholder="Enter Order ID (e.g., ORD-XXXXX)" required="">
+                        <button type="submit" class="btn btn-primary">Track Order</button>
+                    </div>
+                </form>
+                <div id="trackingResult" class="tracking-result"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info fade-in visible">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Visit Us Today</h2>
+                    <p class="contact-description">We'd love to welcome you to Cavio. Stop by for a cup, stay for the
+                        experience.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Artisan Street<br>Downtown, CA 90210</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🕐</div>
+                            <div>
+                                <h4>Hours</h4>
+                                <p>Mon - Fri: 7am - 8pm<br>Sat - Sun: 8am - 9pm</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Contact</h4>
+                                <p>hello@cavio.com<br>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map fade-in visible">
+                    <div class="map-placeholder">
+                        <!-- <span>📍</span>
+                        <p>Interactive Map</p> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">Cavio</a>
+                    <p>Crafting exceptional coffee experiences since 2024.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">IG</a>
+                        <a href="#" class="social-link" aria-label="Facebook">FB</a>
+                        <a href="#" class="social-link" aria-label="Twitter">TW</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Cavio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close" id="cartClose">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-empty show" id="cartEmpty">
+            <svg class="empty-cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <p>Your cart is empty</p>
+            <a href="#menu" class="btn btn-primary" id="browseMenuBtn">Browse Menu</a>
+        </div>
+        <div class="cart-footer hidden" id="cartFooter">
+            <div class="cart-total">
+                <span>Total:</span>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+            <button class="btn btn-primary checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">✕</button>
+
+            <!-- Step 1: Customer Info -->
+            <div class="checkout-step active" id="step1">
+                <h2>Customer Information</h2>
+                <form id="customerForm">
+                    <div class="form-group">
+                        <label for="customerName">Full Name</label>
+                        <input type="text" id="customerName" placeholder="Enter your name" required="">
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">Phone Number</label>
+                        <input type="tel" id="customerPhone" placeholder="+20 1XX XXX XXXX" required="">
+                    </div>
+                    <div class="form-group">
+                        <label>Order Type</label>
+                        <div class="order-type-options">
+                            <label class="order-type-option">
+                                <input type="radio" name="orderType" value="dinein" id="orderTypeDinein" checked="">
+                                <span class="order-type-label">🍽️ Dine In</span>
+                            </label>
+                            <label class="order-type-option">
+                                <input type="radio" name="orderType" value="takeaway" id="orderTypeTakeaway">
+                                <span class="order-type-label">🥡 Takeaway</span>
+                            </label>
+                            <label class="order-type-option">
+                                <input type="radio" name="orderType" value="delivery" id="orderTypeDelivery">
+                                <span class="order-type-label">🚴 Delivery</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div id="deliveryFields" class="delivery-fields hidden">
+                        <div class="form-group">
+                            <label for="deliveryLocation">Delivery Location</label>
+                            <select id="deliveryLocation">
+                                <option value="">-- Select Location --</option>
+                                <option value="portsaid">Port Said (Delivery: 30 EGP)</option>
+                                <option value="portfouad">Port Fouad (Delivery: 20 EGP)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="customerAddress">Delivery Address</label>
+                            <textarea id="customerAddress" placeholder="Enter your full address" rows="3"></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Continue to Payment</button>
+                </form>
+            </div>
+
+            <!-- Step 2: Payment Method -->
+            <div class="checkout-step" id="step2">
+                <h2>Choose Payment Method</h2>
+                <div class="order-summary">
+                    <h4>Order Summary</h4>
+                    <div id="orderSummaryItems"></div>
+                    <div class="summary-subtotal">
+                        <span>Subtotal:</span>
+                        <span id="summarySubtotal">0 EGP</span>
+                    </div>
+                    <div class="summary-delivery">
+                        <span>Delivery Fee:</span>
+                        <span id="deliveryFee">0 EGP</span>
+                    </div>
+                    <div class="summary-total">
+                        <span>Total:</span>
+                        <strong id="summaryTotal">0 EGP</strong>
+                    </div>
+                </div>
+                <div class="payment-methods">
+                    <button class="payment-option" data-method="cash">
+                        <span class="payment-icon">💵</span>
+                        <span class="payment-name">Cash on Delivery</span>
+                    </button>
+                    <button class="payment-option" data-method="instapay">
+                        <span class="payment-icon">📱</span>
+                        <span class="payment-name">Instapay</span>
+                    </button>
+                    <button class="payment-option" data-method="vodafone">
+                        <span class="payment-icon">📲</span>
+                        <span class="payment-name">Vodafone Cash</span>
+                    </button>
+                </div>
+                <button class="btn-back" id="backToInfo">← Back</button>
+            </div>
+
+            <!-- Step 3: Confirmation -->
+            <div class="checkout-step" id="step3">
+                <div class="order-success">
+                    <span class="success-icon">✅</span>
+                    <h2>Order Placed!</h2>
+                    <p>Thank you for your order. Your order ID is:</p>
+                    <strong class="order-id" id="orderId">ORD-XXXXX</strong>
+                    <p class="order-message">We're preparing your items!</p>
+                    <button class="btn btn-primary" id="doneBtn">Done</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">
+        <span class="toast-icon">✓</span>
+        <span class="toast-message" id="toastMessage">Added to cart!</span>
+    </div>
+
+    <!-- Order Completion Modal with Rating -->
+    <div class="completion-modal-overlay" id="completionModal">
+        <div class="completion-modal">
+            <div class="completion-icon">🎉</div>
+            <h2>طلبك جاهز!</h2>
+            <p class="completion-message">Your order is ready! Thank you for choosing Cavio.</p>
+            <p class="order-number">Order: <strong id="completedOrderId">ORD-XXXXX</strong></p>
+
+            <div class="rating-section">
+                <p>قيّم تجربتك معنا</p>
+                <div class="star-rating" id="starRating">
+                    <span class="star" data-rating="1">★</span>
+                    <span class="star" data-rating="2">★</span>
+                    <span class="star" data-rating="3">★</span>
+                    <span class="star" data-rating="4">★</span>
+                    <span class="star" data-rating="5">★</span>
+                </div>
+                <p class="rating-text" id="ratingText">اختر تقييمك</p>
+            </div>
+
+            <button class="btn btn-primary completion-btn" id="submitRating">شكراً لك!</button>
+        </div>
+    </div>
+
+    <!-- Completion Sound -->
+    <audio id="completionSound" preload="auto">
+        <source
+            src="data:audio/wav;base64,UklGRnoGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQoGAACBhYqFbF1fdJivrJBhNjVgodDbq2EcBj+a2teleVIyEV6h1NqoYh0HNTM0oNfQpWcVCg4iMKLa0aNsFQ8KGBy0z7d4PA0YHjWPybe7hkkQFSBBfLm8u4hMGBQOCkOLucO/jVMeIBILRYy5v76MTBcUFCpKgruusJBjKBUyXJvFx8CPUC89TGx3pOLj0bF/VCs5WlydtdPw8N2skksJDCJYeoKXzP39+d6+llcIBBxefXt4uPr/+ejMqmYKCB1cfXl0tfr/+OfNrm0FACFeendxs/n//ufPsXkBAA=="
+            type="audio/wav">
+    </audio>
+
+    <script src="script.js"></script>
+    <!-- Code injected by live-server -->
+    <script>
+        // <![CDATA[  <-- For SVG support
+        if ('WebSocket' in window) {
+            (function () {
+                function refreshCSS() {
+                    var sheets = [].slice.call(document.getElementsByTagName("link"));
+                    var head = document.getElementsByTagName("head")[0];
+                    for (var i = 0; i < sheets.length; ++i) {
+                        var elem = sheets[i];
+                        var parent = elem.parentElement || head;
+                        parent.removeChild(elem);
+                        var rel = elem.rel;
+                        if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+                            var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+                            elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+                        }
+                        parent.appendChild(elem);
+                    }
+                }
+                var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+                var address = protocol + window.location.host + window.location.pathname + '/ws';
+                var socket = new WebSocket(address);
+                socket.onmessage = function (msg) {
+                    if (msg.data == 'reload') window.location.reload();
+                    else if (msg.data == 'refreshcss') refreshCSS();
+                };
+                if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+                    console.log('Live reload enabled.');
+                    sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+                }
+            })();
+        }
+        else {
+            console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+        }
+        // ]]>
+    </script>
+
+
+    <!-- Code injected by live-server -->
+    <script>
+        // <![CDATA[  <-- For SVG support
+        if ('WebSocket' in window) {
+            (function () {
+                function refreshCSS() {
+                    var sheets = [].slice.call(document.getElementsByTagName("link"));
+                    var head = document.getElementsByTagName("head")[0];
+                    for (var i = 0; i < sheets.length; ++i) {
+                        var elem = sheets[i];
+                        var parent = elem.parentElement || head;
+                        parent.removeChild(elem);
+                        var rel = elem.rel;
+                        if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+                            var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+                            elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+                        }
+                        parent.appendChild(elem);
+                    }
+                }
+                var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+                var address = protocol + window.location.host + window.location.pathname + '/ws';
+                var socket = new WebSocket(address);
+                socket.onmessage = function (msg) {
+                    if (msg.data == 'reload') window.location.reload();
+                    else if (msg.data == 'refreshcss') refreshCSS();
+                };
+                if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+                    console.log('Live reload enabled.');
+                    sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+                }
+            })();
+        }
+        else {
+            console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+        }
+        // ]]>
+    </script>
+
+
+</body>
+
+</html>
